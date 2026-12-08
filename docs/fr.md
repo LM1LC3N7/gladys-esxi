@@ -158,3 +158,5 @@ Gladys ne garde que ce qu’il affiche. Les noms d’hôte invités, adresses IP
 MAC, annotations et UUID BIOS des VM ne sont jamais demandés. Les noms des
 hôtes, datastores et VM vont dans Gladys (ils nomment les appareils), jamais
 dans les journaux ni dans `/data`.
+
+VMware, ESXi, vCenter, vSphere et le logo VMware sont des marques de Broadcom. Cette intégration est non officielle, sans lien avec Broadcom ni approuvée par Broadcom.

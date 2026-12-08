@@ -20,8 +20,6 @@ vSphere API (SOAP, `/sdk`).
 and are tested against a fake server only. No dependency but the Gladys SDK:
 only the few SOAP calls needed are written by hand.
 
-Unofficial integration, not affiliated with VMware or Broadcom.
-
 ## Documentation
 
 - English: [docs/en.md](docs/en.md)
@@ -61,3 +59,5 @@ See [CLAUDE.md](CLAUDE.md) for the architecture and the rules, and
 
 Apache License 2.0, see [LICENSE](LICENSE) and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+VMware, ESXi, vCenter, vSphere and the VMware logo are trademarks of Broadcom. This integration is unofficial and is not affiliated with, endorsed or sponsored by Broadcom.

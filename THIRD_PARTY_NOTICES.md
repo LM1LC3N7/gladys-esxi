@@ -41,9 +41,6 @@ whose certificate matched; a size cap and a deadline on every answer; no
 redirect followed; the text of a SOAP fault is never kept, only its type; no
 other method of the API is reachable. Nothing of pyVmomi runs in the image.
 
-VMware, ESXi, vCenter and vSphere are trademarks of Broadcom; this
-integration is unofficial and not affiliated with VMware or Broadcom.
-
 ## LM1LC3N7/gladys-teltonika and LM1LC3N7/gladys-linn
 
 The structure of the app (start queue, epochs of the loop, refusal kept as
@@ -52,3 +49,5 @@ pauses, state budget, transport badges, the deadlines of a command) follows
 the Teltonika integration, and the XML parser follows the one of the Linn
 integration, both of the same author, under the Apache License 2.0 of this
 repository.
+
+VMware, ESXi, vCenter, vSphere and the VMware logo are trademarks of Broadcom. This integration is unofficial and is not affiliated with, endorsed or sponsored by Broadcom.

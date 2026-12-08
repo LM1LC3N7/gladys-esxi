@@ -178,6 +178,7 @@ up to date at the end of every milestone.
 - **Caps**: answers 4 MiB, XML 200,000 elements and 32 levels, texts 64
   characters, 15 s per request, 45 s per reading.
 - **No dashboard widget** in v1.
+- 2026-12-08 — Logo: permitted; https://www.vmware.com header logo https://www.vmware.com/media/blt8c9a8aaca0ffd4ac/blt5a3e185aed7848a3/65fac63dd3267616e27e7051/vmware-logo-grey.svg; https://www.broadcom.com/company/legal/terms-of-use has only a general content clause, no logo clause; holder read in the footer: Broadcom (Broadcom Inc. and/or its subsidiaries).
 
 ## Next
 

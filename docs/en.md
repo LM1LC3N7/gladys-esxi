@@ -24,8 +24,6 @@ standby, and never powers a VM off or resets it the hard way.
 > Tell on the Gladys forum what works and what does not, with the version of
 > ESXi or vCenter.
 
-Unofficial integration, not affiliated with VMware or Broadcom.
-
 ## Before you start
 
 1. **Create an account for Gladys** rather than using `root`. On a
@@ -144,3 +142,5 @@ Gladys keeps only what it shows. The guest host names, IP and MAC addresses,
 annotations and BIOS UUIDs of the VMs are never asked for. The names of the
 hosts, datastores and VMs go to Gladys (they name the devices), never to the
 logs nor to `/data`.
+
+VMware, ESXi, vCenter, vSphere and the VMware logo are trademarks of Broadcom. This integration is unofficial and is not affiliated with, endorsed or sponsored by Broadcom.
